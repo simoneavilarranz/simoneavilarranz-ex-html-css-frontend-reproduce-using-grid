@@ -24,11 +24,9 @@ p {
     grid-template-columns: repeat(6, 1fr);
     gap: 10px;
     text-align: center;
-    grid-template-areas: colors colors colors colors colors colors;
 }
 
 .item1 {
-    grid-area: colors;
     background-color: black;
 }
 
@@ -96,6 +94,5 @@ p {
 }
 
 .item17 {
-    grid-area: green;
     background-color: green;
 }
