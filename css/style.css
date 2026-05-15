@@ -1,0 +1,13 @@
+h {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+    font-family: "Pixelify-Sans", sans-serif;
+}
+
+.container {
+    display: grid;
+    gap: 10px;
+    text-align: center;
+}
