@@ -1,3 +1,7 @@
+body {
+    background-color: rgb(237, 237, 237);
+}
+
 h1, h2 {
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -49,13 +53,10 @@ p {
 }
 
 .item7 {
+    color: black;
     background-color: white;
     stroke: gray;
     stroke-width: 3px;
-}
-
-.item7 p {
-    color: black;
 }
 
 .item8 {
