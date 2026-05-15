@@ -51,7 +51,11 @@ p {
 .item7 {
     background-color: white;
     stroke: gray;
-    stroke-width: 1px;
+    stroke-width: 3px;
+}
+
+.item7 p {
+    color: black;
 }
 
 .item8 {
