@@ -10,8 +10,8 @@ h1, h2 {
 p {
     font-family: Pixelify-Sans;
     color: white;
-    background-color: black;
     border-radius: 10px;
+    height: 50px;
 }
 
 .container {
@@ -19,4 +19,76 @@ p {
     grid-template-columns: repeat(6, 1fr);
     gap: 10px;
     text-align: center;
+}
+
+.item1 {
+    grid-area: colors;
+    background-color: black;
+}
+
+.item2 {
+    background-color: black;
+}
+
+.item3 {
+    background-color: teal;
+}
+
+.item4 {
+    background-color: blue;
+}
+
+.item5 {
+    background-color: navy;
+}
+
+.item6 {
+    background-color: lime;
+}
+
+.item7 {
+    background-color: white;
+    stroke: gray;
+    stroke-width: 1px;
+}
+
+.item8 {
+    background-color: purple;
+}
+
+.item9 {
+    background-color: yellow;
+}
+
+.item10 {
+    background-color: olive;
+}
+
+.item11 {
+    background-color: red;
+}
+
+.item12 {
+    background-color: maroon;
+}
+
+.item13 {
+    background-color: gray;
+}
+
+.item14 {
+    background-color: olivedrab;
+}
+
+.item15 {
+    background-color: deepskyblue;
+}
+
+.item16 {
+    background-color: fuchsia;
+}
+
+.item17 {
+    grid-area: green;
+    background-color: green;
 }
