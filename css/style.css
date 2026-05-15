@@ -1,13 +1,14 @@
-h {
+h1, h2 {
     font-family: Arial, Helvetica, sans-serif;
 }
 
 p {
-    font-family: "Pixelify-Sans", sans-serif;
+    font-family: "Pixelify Sans", sans-serif;
 }
 
 .container {
     display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
     gap: 10px;
     text-align: center;
 }
