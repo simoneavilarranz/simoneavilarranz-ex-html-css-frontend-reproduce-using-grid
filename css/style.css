@@ -17,17 +17,23 @@ p {
     border-radius: 10px;
     height: 75px;
     vertical-align: middle;
+    align-self: center;
 }
 
 .container {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
-    gap: 10px;
+    gap: 5px;
     text-align: center;
+    grid-template-areas: 'colors colors colors colors colors colors'
+    '. . . . . .'
+    '. . . . . .'
+    '. . . verde verde verde';
 }
 
 .item1 {
     background-color: black;
+    grid-area: colors;
 }
 
 .item2 {
@@ -94,5 +100,6 @@ p {
 }
 
 .item17 {
+    grid-area: verde;
     background-color: green;
 }
