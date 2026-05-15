@@ -2,8 +2,13 @@ h1, h2 {
     font-family: Arial, Helvetica, sans-serif;
 }
 
+@font-face {
+    font-family: Pixelify-Sans;
+    src: url(/assets/PixelifySans-VariableFont_wght.ttf);
+}
+
 p {
-    font-family: "Pixelify Sans", sans-serif;
+    font-family: Pixelify-Sans;
 }
 
 .container {
