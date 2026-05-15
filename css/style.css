@@ -11,7 +11,8 @@ p {
     font-family: Pixelify-Sans;
     color: white;
     border-radius: 10px;
-    height: 50px;
+    height: 75px;
+    vertical-align: middle;
 }
 
 .container {
@@ -19,6 +20,7 @@ p {
     grid-template-columns: repeat(6, 1fr);
     gap: 10px;
     text-align: center;
+    grid-template-areas: colors colors colors colors colors colors;
 }
 
 .item1 {
