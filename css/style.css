@@ -17,7 +17,7 @@ h1, h2 {
 p {
     font-family: Pixelify-Sans;
     color: white;
-    border-radius: 15px;
+    border-radius: 10px;
     height: 75px;
     vertical-align: middle;
     align-self: center;
@@ -110,7 +110,7 @@ p {
     background-color: green;
 }
 
-@media (max-width: 900px) {
+@media screen and (max-width: 900px) {
     .container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -125,7 +125,7 @@ p {
 }
 }
 
-@media (max-width: 600px) {
+@media screen and (max-width: 600px) {
     .container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
