@@ -17,7 +17,9 @@ h1, h2 {
 p {
     font-family: Pixelify-Sans;
     color: white;
-    border-radius: 10px;
+    border-style: solid;
+    border-color: gray;
+    border-radius: 3px;
     height: 75px;
     vertical-align: middle;
     align-self: center;
