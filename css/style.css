@@ -1,5 +1,6 @@
 body {
     background-color: rgb(237, 237, 237);
+    margin-top: 30%;
 }
 
 h1, h2 {
@@ -23,7 +24,8 @@ p {
 .container {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
-    gap: 5px;
+    grid-column: 15px;
+    row-gap: 15px;
     text-align: center;
     grid-template-areas: 'colors colors colors colors colors colors'
     '. . . . . .'
